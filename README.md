@@ -12,7 +12,9 @@ Enlace: https://hugh0ah.github.io/para-sonia/
 
 ## Cómo está montado
 
-`index.html` es la página. Los modelos de IA van aparte en `modelos/` y cada uno se descarga solo la
+`index.html` carga la interfaz y los módulos compartidos de `recursos/`. Las luces, los códecs de imagen y el visor PDF se ejecutan por separado. La aplicación guarda esos módulos al instalarse para poder abrirlos también sin conexión.
+
+Los modelos de IA van aparte en `modelos/` y cada uno se descarga solo la
 primera vez que se usa su herramienta; después queda guardado en el navegador. Las fotos y los archivos
 no salen del dispositivo.
 
